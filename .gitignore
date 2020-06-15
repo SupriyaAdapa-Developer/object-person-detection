@@ -1,0 +1,27 @@
+# model weights — too large to commit
+models/*.weights
+models/*.onnx
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+
+# virtualenvs
+.venv/
+venv/
+env/
+
+# editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# uploads / runtime
+uploads/
+*.log
