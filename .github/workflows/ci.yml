@@ -17,5 +17,5 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - run: pip install -r requirements-dev.txt
-      - run: ruff check detector tests scripts
+      - run: ruff check detector tests scripts app
       - run: pytest -v --cov=detector --cov-report=term-missing

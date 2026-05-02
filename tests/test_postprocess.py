@@ -1,6 +1,5 @@
 """Unit tests for post-processing helpers."""
 import numpy as np
-import pytest
 
 from detector.postprocess import filter_predictions, non_max_suppression
 
